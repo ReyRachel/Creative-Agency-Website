@@ -1,4 +1,4 @@
-﻿# StudioOrbit
+﻿# Creative-Agency-Website
 
 A creative agency website built with React and Vite, with animated sections and responsive layouts.
 
